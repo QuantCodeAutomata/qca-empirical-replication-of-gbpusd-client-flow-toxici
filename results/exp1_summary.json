@@ -1,0 +1,15 @@
+{
+  "n_raw_rows": 76680,
+  "n_minute_bars": 76680,
+  "adv": 345.2889513264772,
+  "flow_mean": 3.622910415660466e-05,
+  "flow_std": 0.0023246957034662617,
+  "n_trading_days": 142,
+  "toxicity_mean": 0.019563716244566518,
+  "toxicity_std": 0.12238674606873097,
+  "daily_flow_vol_cond": 0.053839892618568336,
+  "pct_directional_days": 13.380281690140844,
+  "hedge_vs_flow_corr": -0.2469999653150543,
+  "near_martingale_day": "2024-03-12 00:00:00",
+  "directional_day": "2023-11-01 00:00:00"
+}

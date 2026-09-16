@@ -1,0 +1,4 @@
+scenario,sigma_nonneg,sigma_max,terminal_A00,terminal_A03,A_symmetric,prop22_theta_err,prop22_Z_err,assump34_pass,conv_rate,overall_pass
+Scenario 1 (a<0),True,6.867968248989564e-05,100.0,-0.5,True,2.8872303853288983e-16,3.918306651362613e-16,False,1.9293025372933494,True
+Scenario 2 (a>0),True,0.00015243097085703612,100.0,-0.5,True,6.29704621779581e-16,6.29704621779581e-16,False,4.617612380335666,True
+Scenario 3 (short-horizon),True,3.936656577693682e-06,100.0,-0.5,True,2.9724080185047907e-16,4.552293871723512e-17,N/A (Scenario 3),0.6255105874979142,True
